@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<h1>📝 Admission Analytics</h1><div class="prediction">Predicted next-year applications: <b>{{forecast}}</b></div><section class="panel"><table><tr><th>Year</th><th>Applications</th><th>Admitted</th></tr>{% for r in rows %}<tr><td>{{r[0]}}</td><td>{{r[1]}}</td><td>{{r[2]}}</td></tr>{% endfor %}</table></section>{% endblock %}
